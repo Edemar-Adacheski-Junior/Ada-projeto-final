@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build do .NET
+bin/
+obj/
+build-validacao/
+build-validacao-projeto/
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
+
+# Arquivos enviados durante testes
+Storage/*
+!Storage/.gitkeep
+
+# Repositorio Git criado dentro desta pasta para publicacao
+Ada-projeto-final/
